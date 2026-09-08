@@ -141,6 +141,10 @@
 </p>
 
 <p align="center">
+  <img src="https://ghfind.com/api/card/mini/creative-singh" alt="GitHub Roast score card" width="440" />
+</p>
+
+<p align="center">
   <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=creative-singh&theme=radical&hide_border=false" />
 </p>
 
