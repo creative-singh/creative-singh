@@ -156,6 +156,10 @@
   </picture>
 </p>
 
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/3db01ae6-3fac-4948-a5e4-c5626050ea75" alt="google-cloud-cybersecurity-certificate-small">
+</p>
+
 ---
 
 ## 🔗 Connect With Me
